@@ -1,0 +1,64 @@
+<section id="offres">
+  <h2>Nos Offres</h2>
+  <div class="cards">
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg" alt="Netflix" class="card-img">
+      <h3>Netflix</h3>
+      <p>Abonnement mensuel</p>
+      <span class="price">3000 F</span>
+    </div>
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/f/f1/Prime_Video.png" alt="Prime Video" class="card-img">
+      <h3>Prime Video</h3>
+      <p>Abonnement mensuel</p>
+      <span class="price">3000 F</span>
+    </div>
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/2/26/Spotify_logo_with_text.svg" alt="Spotify" class="card-img">
+      <h3>Spotify</h3>
+      <p>Abonnement mensuel</p>
+      <span class="price">3300 F</span>
+    </div>
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/d/de/Apple_Music_logo.svg" alt="Apple Music" class="card-img">
+      <h3>Apple Music</h3>
+      <p>Abonnement mensuel</p>
+      <span class="price">3750 F</span>
+    </div>
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/en/5/56/Real_Madrid_CF.svg" alt="Real Madrid" class="card-img">
+      <h3>Maillot Real Madrid</h3>
+      <p>Simple</p>
+      <span class="price">9000 F</span>
+    </div>
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/en/4/47/FC_Barcelona_%28crest%29.svg" alt="FC Barcelone" class="card-img">
+      <h3>Maillot FC Barcelone</h3>
+      <p>Personnalisé</p>
+      <span class="price">13000 F</span>
+    </div>
+  </div>
+</section>
+
+<section id="paiement">
+  <h2>Moyens de Paiement</h2>
+  <ul class="paiement-list">
+    <li><img src="https://seeklogo.com/images/O/orange-money-logo-0F3C1A6A0E-seeklogo.com.png" alt="Orange Money" class="icon"> Orange Money</li>
+    <li><img src="https://seeklogo.com/images/W/wave-app-logo-6B0C1A6A0E-seeklogo.com.png" alt="Wave" class="icon"> Wave</li>
+    <li><img src="https://seeklogo.com/images/F/free-money-logo-0F3C1A6A0E-seeklogo.com.png" alt="Free Money" class="icon"> Free Money</li>
+    <li><img src="https://upload.wikimedia.org/wikipedia/commons/b/b5/PayPal.svg" alt="PayPal" class="icon"> PayPal (sur demande)</li>
+  </ul>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" class="icon"> 
+    Sénégal : <a href="https://wa.me/221777758870">+221 77 775 8870</a>
+  </p>
+  <p>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" class="icon"> 
+    Gabon : <a href="https://wa.me/24107791817">+241 07 79 18 17</a>
+  </p>
+  <p>Email : <strong>contact@asmk.com</strong></p>
+</section>

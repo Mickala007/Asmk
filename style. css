@@ -1,0 +1,12 @@
+.card-img {
+  width: 100px;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+.icon {
+  width: 24px;
+  height: 24px;
+  vertical-align: middle;
+  margin-right: 8px;
+}
